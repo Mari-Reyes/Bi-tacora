@@ -24,6 +24,22 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 
 ---
 
+## M2 · Liderazgo *(7 de diciembre de 2026)*
+
+### 01 · Misión (Autodiagnóstico: Mi estilo de liderazgo)
+- **Estilo predominante identificado:** Liderazgo participativo / democrático (enfocado en la escucha activa, la apertura a recomendaciones y la construcción colectiva).
+- **Enfoque personal:** Entiendo el liderazgo no como imponer decisiones desde un cargo, sino como facilitar que el equipo se sienta escuchado, aportar claridad cuando hay dudas y construir mejores soluciones integrando los puntos de vista de todos.
+
+### 02 · Commit
+- **¿Qué aprendí?** Que liderar no depende de tener un título o jerarquía formal, sino de la iniciativa y la capacidad de escuchar genuinamente al equipo. Abrir espacio a las recomendaciones de los demás no resta autoridad; al contrario, fortalece la confianza y mejora la calidad técnica de las decisiones.
+- **¿Cómo lo apliqué hoy?** Al realizar el autodiagnóstico de liderazgo, evalué con honestidad cómo suelo reaccionar al orientar a mis compañeros, reconociendo que mi mayor fortaleza está en escuchar ideas antes de decidir y en mantener una actitud receptiva ante la retroalimentación.
+- **¿A qué me comprometo?** A practicar la escucha activa en cada proyecto de desarrollo, validando las sugerencias de mis compañeros antes de tomar decisiones técnicas y evitando imponer mis propias soluciones por encima del criterio del equipo.
+
+### 03 · Situación en etapa productiva (Liderar sin tener un cargo)
+- **Situación:** En un proyecto de desarrollo donde el equipo empieza a tener reprocesos o confusiones porque cada persona interpreta de forma distinta los requerimientos o la estructura de tareas.
+- **¿Qué haría?** Sin esperar a tener un rol de líder formal, propondría un espacio breve de sincronización para escuchar qué bloqueos o recomendaciones tiene cada compañero, tomaría nota de los acuerdos clave y ayudaría a organizar un tablero o lista clara de prioridades consensuada entre todos para avanzar alineados.
+
+
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
 *(Espacio reservado para volver a esta pregunta al finalizar las 8 misiones y comparar mi perspectiva inicial con mi versión profesional 1.0).*[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)
