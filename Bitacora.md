@@ -39,6 +39,8 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Situación:** En un proyecto de desarrollo donde el equipo empieza a tener reprocesos o confusiones porque cada persona interpreta de forma distinta los requerimientos o la estructura de tareas.
 - **¿Qué haría?** Sin esperar a tener un rol de líder formal, propondría un espacio breve de sincronización para escuchar qué bloqueos o recomendaciones tiene cada compañero, tomaría nota de los acuerdos clave y ayudaría a organizar un tablero o lista clara de prioridades consensuada entre todos para avanzar alineados.
 
+- **Evidencia del autodiagnóstico:** [Ver resultado en Canva](https://canva.link/c1991om0iz9hvb9)
+
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
