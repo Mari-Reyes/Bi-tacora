@@ -51,6 +51,11 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Rol asumido y dinámica:** Desarrolladora dentro de un esquema de interdependencia positiva donde cada rol cumplió una función necesaria para el resultado.
 - **Daily de los 12 minutos:** Revisamos brevemente qué teníamos avanzado, qué seguía para cerrar el prototipo a tiempo y qué bloqueos o ajustes de alcance/requisitos debíamos resolver.
 
+### 02 · Commit
+- **¿Qué aprendí?** Que el trabajo en equipo efectivo en un sprint corto depende de tener roles claros desde el inicio, respetar los tiempos y apoyarnos mutuamente (interdependencia positiva) en lugar de pisarnos o improvisar sin rumbo.
+- **¿Cómo lo apliqué?** Desarrollar un rápido mokcup siquiendo los requisititos del ejercicio y sobre todo con la participación de todo el grupo.
+- **¿A qué me comprometo?** A asumir con claridad mi rol dentro de cada equipo, comunicar bloqueos a tiempo en los *dailies* y colaborar activamente para que el grupo cumpla los requisitos y los tiempos sin perder la calidad.
+
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
