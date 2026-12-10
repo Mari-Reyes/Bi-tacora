@@ -41,6 +41,16 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 
 - **Evidencia del autodiagnóstico:** [Ver resultado en Canva](https://canva.link/c1991om0iz9hvb9)
 
+---
+
+## M3 · Trabajo en equipo *(9 de diciembre de 2026)*
+
+### 01 · Misión (Mini sprint y roles de Scrum)
+- **Reto:** Diseñar en papel el prototipo de una app para que los estudiantes de Campuslands organicen sus entregas, en equipos de 5 y con un límite de 25 minutos en mesa más demostración de 2 minutos.
+- **Requisitos verificados:** Mínimo 3 pantallas, calendario de entregas, recordatorios y una vía para pedir ayuda a un compañero.
+- **Rol asumido y dinámica:** Desarrolladora dentro de un esquema de interdependencia positiva donde cada rol cumplió una función necesaria para el resultado.
+- **Daily de los 12 minutos:** Revisamos brevemente qué teníamos avanzado, qué seguía para cerrar el prototipo a tiempo y qué bloqueos o ajustes de alcance/requisitos debíamos resolver.
+
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
