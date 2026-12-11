@@ -56,6 +56,19 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **¿Cómo lo apliqué?** Desarrollar un rápido mokcup siquiendo los requisititos del ejercicio y sobre todo con la participación de todo el grupo.
 - **¿A qué me comprometo?** A asumir con claridad mi rol dentro de cada equipo, comunicar bloqueos a tiempo en los *dailies* y colaborar activamente para que el grupo cumpla los requisitos y los tiempos sin perder la calidad.
 
+---
+
+## M4 · Comunicación eficaz — Traducir código a personas *(10 de diciembre de 2026)*
+
+### 01 · Misión (Situación real)
+- **Actividad en parejas (retrato sin nombrar el dibujo):** Sentados en el piso en fila (uno detrás de otro), un compañero recibía una imagen de la profesora y debía guiar al otro para dibujarla sin decir directamente qué era. Se evidenció que, cuando las indicaciones no son precisas o claras, la otra persona interpreta una idea distinta.
+- **Rompehielo técnico con personas nuevas:** Un compañero elegido debía explicar un tema visto en programación a estudiantes recién ingresados sin conocimiento previo del tema. Quedó en evidencia la necesidad de traducir conceptos técnicos a un lenguaje sencillo, claro y cercano, usando ejemplos cotidianos como ocurre al hablar con clientes.
+
+### 02 · Commit (#4)
+- **Qué aprendí:** Que comunicar bien no es solo hablar o dar información, sino asegurarme de que el otro entienda exactamente lo mismo. Explicar temas técnicos con palabras simples y ejemplos del día a día es clave para que personas sin base técnica —como los clientes o compañeros nuevos— comprendan lo que pasa en el desarrollo.
+- **Cómo lo apliqué:** Participé en la dinámica de comunicación sin contacto visual directo para observar cómo las instrucciones ambiguas distorsionan el resultado, y analicé el ejercicio de explicar programación a compañeros nuevos para identificar qué expresiones técnicas conviene traducir a un lenguaje cotidiano.
+- **A qué me comprometo:** **Qué cambiaré en mi forma de comunicarme con clientes y compañeros:** Con los clientes, dejaré de usar jerga técnica sin traducir y explicaré avances, alcances o bloqueos con ejemplos sencillos y cotidianos, confirmando siempre que hayan entendido. Con mis compañeros, daré instrucciones más claras, estructuradas y verificables (sin asumir que "ya se sobreentiende") para evitar malentendidos y retrabajos.
+
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
