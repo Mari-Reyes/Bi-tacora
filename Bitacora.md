@@ -69,6 +69,18 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Cómo lo apliqué:** Participé en la dinámica de comunicación sin contacto visual directo para observar cómo las instrucciones ambiguas distorsionan el resultado, y analicé el ejercicio de explicar programación a compañeros nuevos para identificar qué expresiones técnicas conviene traducir a un lenguaje cotidiano.
 - **A qué me comprometo:** **Qué cambiaré en mi forma de comunicarme con clientes y compañeros:** Con los clientes, dejaré de usar jerga técnica sin traducir y explicaré avances, alcances o bloqueos con ejemplos sencillos y cotidianos, confirmando siempre que hayan entendido. Con mis compañeros, daré instrucciones más claras, estructuradas y verificables (sin asumir que "ya se sobreentiende") para evitar malentendidos y retrabajos.
 
+---
+
+## M5 · Resolución de problemas *(11 de diciembre de 2026)*
+
+### 01 · Misión (Tipos de conflicto y estilos de comunicación)
+- **Tipos de conflicto trabajados:** Identificamos cómo los problemas en el trabajo pueden originarse por factores **relacionales** (roces, desconfianza o malentendidos personales), de **valores** (diferencias en principios o criterios sobre lo correcto), de **datos** (información incompleta, distinta o mal interpretada) o **estructurales** (falta de claridad en roles, tiempos, recursos o procesos).
+- **Estilos de comunicación ante el conflicto:** Analizamos el impacto de responder desde una comunicación **pasiva** (callar, ceder o acumular inconformidad sin expresar límites), **agresiva** (atacar, culpar o imponer de forma brusca) frente a una postura clara y respetuosa que permita abordar la raíz del problema.
+
+### 02 · Commit (#5)
+- **¿Qué aprendí?** Que resolver un problema de forma efectiva empieza por diagnosticar qué tipo de conflicto es (relacional, de valores, de datos o estructural) y cómo nos estamos comunicando. Responder de manera pasiva suele dejar el problema abierto y generar desgaste, mientras que una respuesta agresiva tensa el ambiente y bloquea los acuerdos.
+- **¿Cómo lo apliqué?** Analicé las diferencias entre conflictos relacionales, de valores, de datos y estructurales, contrastando cómo las reacciones pasivas o agresivas dificultan la resolución frente a una comunicación clara y centrada en el origen real del desacuerdo.
+- **A qué me comprometo?** A identificar primero si un desacuerdo es de datos, estructural, relacional o de valores antes de reaccionar, evitando tanto callar lo que afecta al trabajo (estilo pasivo) como responder con dureza o imposición (estilo agresivo), para buscar soluciones concretas y respetuosas con el equipo.
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
