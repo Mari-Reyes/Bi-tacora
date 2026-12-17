@@ -95,6 +95,23 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Cuando me enfrento a una situación difícil, normalmente...** me frustro muy rápido y siento ganas de llorar; me doy un espacio para desahogarme, trato de calmarme y, una vez que bajo la intensidad, busco mejores opciones para resolver el problema.
 - **A partir de hoy me comprometo a...** darme un respiro breve ante la presión o los imprevistos para reconocer lo que siento sin juzgarme, transitar el momento con calma y enfocarme en buscar soluciones prácticas junto al equipo cuando esté lista para actuar.
 
+---
+
+## M7 · Adaptabilidad *(15 de diciembre de 2026)*
+
+### 01 · Misión (Cambios del cliente bajo Scrum)
+- **Dinámica:** En equipos y bajo la metodología Scrum, trabajamos en el diseño y documentación de una aplicación con un bloque inicial de 10 minutos, pero cada 3 minutos la profesora asumía el rol de cliente pidiendo nuevas funcionalidades o cambios sobre lo que ya estaba avanzado.
+- **Regla clave:** Adaptar y ajustar el trabajo sobre la base existente —sin borrar ni tachar lo construido— para responder a los cambios inesperados con flexibilidad y orden.
+
+### 02 · Commit (#7 — Mi aprendizaje continuo)
+- **¿Qué aprendí?** Que la adaptabilidad en el desarrollo de software no significa tirar a la basura lo avanzado cuando cambian los requerimientos, sino saber iterar y ajustar la base con orden y apertura frente a lo inesperado.
+- **¿Cómo lo apliqué?** Durante la simulación con el rol de cliente, trabajé en equipo para incorporar las nuevas peticiones y ajustes sobre lo ya documentado sin borrar ni tachar el avance previo, manteniendo el enfoque en adaptarnos sin bloquearnos.
+- **A qué me comprometo:** A mantener una actitud flexible ante cambios de alcance o nuevas ideas del cliente, construyendo soluciones modulares y ajustables sobre lo ya avanzado, y a sostener mi aprendizaje autónomo con constancia.
+
+### 03 · Plan a 3 meses (Commit #7)
+- **En los próximos 3 meses aprenderé:** Implementación de bases de datos en páginas web, mejores habilidades en los diseños de páginas web y la creación de sitios web rentables.
+- **Lo haré así:** Creando proyectos personales en los cuales pueda aprender sobre todas estas cosas, con el objetivo de tener mejores trabajos en mi portafolio y de esta manera empezar a producir.
+
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
 *(Espacio reservado para volver a esta pregunta al finalizar las 8 misiones y comparar mi perspectiva inicial con mi versión profesional 1.0).*[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)
