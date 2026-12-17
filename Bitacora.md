@@ -82,6 +82,19 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **¿Cómo lo apliqué?** Analicé las diferencias entre conflictos relacionales, de valores, de datos y estructurales, contrastando cómo las reacciones pasivas o agresivas dificultan la resolución frente a una comunicación clara y centrada en el origen real del desacuerdo.
 - **A qué me comprometo?** A identificar primero si un desacuerdo es de datos, estructural, relacional o de valores antes de reaccionar, evitando tanto callar lo que afecta al trabajo (estilo pasivo) como responder con dureza o imposición (estilo agresivo), para buscar soluciones concretas y respetuosas con el equipo.
 
+---
+
+## M6 · Inteligencia emocional *(14 de diciembre de 2026)*
+
+### 01 · Misión (Traslado bajo presión)
+- **Reto:** En grupos, debíamos transportar cinco pelotas de ping pong al otro extremo del salón sin tocarlas directamente, utilizando únicamente tres palos de pincho, un aro y lana.
+- **Factor de presión:** Durante el ejercicio, la profesora generó tensión y estrés con frases como *"no, así no es"* o *"devuélvanse"*, retándonos a regular nuestras emociones y enfocarnos en la solución en lugar de reaccionar por impulso.
+
+### 02 · Commit (#6 — Mi compromiso emocional)
+- **Hoy descubrí que...** la presión externa y los comentarios bruscos durante un reto pueden activar rápido el estrés o la frustración, pero detenerme a regular lo que siento es clave para ver opciones claras y resolver con calma en vez de reaccionar por impulso.
+- **Cuando me enfrento a una situación difícil, normalmente...** me frustro muy rápido y siento ganas de llorar; me doy un espacio para desahogarme, trato de calmarme y, una vez que bajo la intensidad, busco mejores opciones para resolver el problema.
+- **A partir de hoy me comprometo a...** darme un respiro breve ante la presión o los imprevistos para reconocer lo que siento sin juzgarme, transitar el momento con calma y enfocarme en buscar soluciones prácticas junto al equipo cuando esté lista para actuar.
+
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
 *(Espacio reservado para volver a esta pregunta al finalizar las 8 misiones y comparar mi perspectiva inicial con mi versión profesional 1.0).*[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)
