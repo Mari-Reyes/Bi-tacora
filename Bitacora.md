@@ -22,6 +22,12 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Cómo lo apliqué:** Participé en el análisis grupal del caso asignado evaluando las consecuencias reales de cada decisión frente a los cuatro valores trabajados, cuestionando la postura de "no decir nada" ante una falta ética y defendiendo una salida íntegra y responsable.
 - **A qué me comprometo:** A mantener mis valores no negociables (especialmente la honestidad y la integridad) por encima de la presión externa o de jerarquías, comunicando con respeto cuando algo no sea correcto y eligiendo entornos laborales donde no tenga que comprometer mi criterio profesional.
 
+### 03 · Commit (Ficha 3 — Dos compromisos éticos)
+
+git commit -m "Cuando use código de otra persona, citaré la fuente y revisaré su licencia.
+
+git commit -m "Compromiso 2: Cuando detecte un fallo de seguridad, un error o una solicitud poco ética, lo reportaré con evidencia en el canal del proyecto antes de desplegar"
+
 ---
 
 ## M2 · Liderazgo *(7 de diciembre de 2026)*
@@ -41,6 +47,12 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 
 - **Evidencia del autodiagnóstico:** [Ver resultado en Canva](https://canva.link/c1991om0iz9hvb9)
 
+### 04 · Commit #2: liderar sin tener un cargo
+
+git commit -m "Si nadie organiza las tareas del sprint, propondré una lista y preguntaré quién toma cada una
+
+git commit -m "Situación: Reprocesos o confusiones por distintas interpretaciones de los requerimientos · Lo que haría: Proponer una sincronización breve, escuchar recomendaciones y acordar un tablero claro de prioridades"
+
 ---
 
 ## M3 · Trabajo en equipo *(9 de diciembre de 2026)*
@@ -56,6 +68,17 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **¿Cómo lo apliqué?** Desarrollar un rápido mokcup siquiendo los requisititos del ejercicio y sobre todo con la participación de todo el grupo.
 - **¿A qué me comprometo?** A asumir con claridad mi rol dentro de cada equipo, comunicar bloqueos a tiempo en los *dailies* y colaborar activamente para que el grupo cumpla los requisitos y los tiempos sin perder la calidad.
 
+### 03 · Commit #3: Coevaluación y trabajo en equipo
+- **Criterios de coevaluación (1 a 3 por compañero):**
+  - Cumplió su rol
+  - Aportó ideas
+  - Escuchó y respetó el aporte de otros
+  - Se comprometió con la meta común
+
+git commit -m "Lo que aporto a un equipo: Escucha activa, cumplimiento de mi rol, apertura a las ideas de los demás y apoyo para lograr la meta común"
+
+git commit -m "Lo que debo mejorar: Comunicar mis bloqueos con mayor rapidez y sostener la calma cuando el tiempo apremia"
+
 ---
 
 ## M4 · Comunicación eficaz — Traducir código a personas *(10 de diciembre de 2026)*
@@ -69,6 +92,12 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **Cómo lo apliqué:** Participé en la dinámica de comunicación sin contacto visual directo para observar cómo las instrucciones ambiguas distorsionan el resultado, y analicé el ejercicio de explicar programación a compañeros nuevos para identificar qué expresiones técnicas conviene traducir a un lenguaje cotidiano.
 - **A qué me comprometo:** **Qué cambiaré en mi forma de comunicarme con clientes y compañeros:** Con los clientes, dejaré de usar jerga técnica sin traducir y explicaré avances, alcances o bloqueos con ejemplos sencillos y cotidianos, confirmando siempre que hayan entendido. Con mis compañeros, daré instrucciones más claras, estructuradas y verificables (sin asumir que "ya se sobreentiende") para evitar malentendidos y retrabajos.
 
+### 03 · Commit #4: Mi comunicación profesional
+
+git commit -m "Con clientes: Dejaré de usar jerga técnica sin traducir y explicaré avances, alcances o bloqueos con ejemplos sencillos y cotidianos, confirmando siempre que hayan entendido"
+
+git commit -m "Con compañeros: Daré instrucciones más claras, estructuradas y verificables, sin asumir que las cosas ya se sobreentienden, para evitar malentendidos y retrabajos"
+
 ---
 
 ## M5 · Resolución de problemas *(11 de diciembre de 2026)*
@@ -81,6 +110,12 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **¿Qué aprendí?** Que resolver un problema de forma efectiva empieza por diagnosticar qué tipo de conflicto es (relacional, de valores, de datos o estructural) y cómo nos estamos comunicando. Responder de manera pasiva suele dejar el problema abierto y generar desgaste, mientras que una respuesta agresiva tensa el ambiente y bloquea los acuerdos.
 - **¿Cómo lo apliqué?** Analicé las diferencias entre conflictos relacionales, de valores, de datos y estructurales, contrastando cómo las reacciones pasivas o agresivas dificultan la resolución frente a una comunicación clara y centrada en el origen real del desacuerdo.
 - **A qué me comprometo?** A identificar primero si un desacuerdo es de datos, estructural, relacional o de valores antes de reaccionar, evitando tanto callar lo que afecta al trabajo (estilo pasivo) como responder con dureza o imposición (estilo agresivo), para buscar soluciones concretas y respetuosas con el equipo.
+
+### 03 · Commit #5: Resolver para avanzar
+
+git commit -m "Aprendí que: Primero debo identificar el tipo de conflicto (relacional, de valores, de datos o estructural) y evitar tanto la comunicación pasiva como la agresiva"
+
+git commit -m "Lo aplicaré cuando: Surjan desacuerdos o bloqueos en el equipo durante un proyecto, buscando la raíz del problema con comunicación clara y respetuosa para llegar a acuerdos"
 
 ---
 
@@ -112,12 +147,24 @@ No se trata solo de que un sistema funcione, sino de **cómo** se construye y **
 - **En los próximos 3 meses aprenderé:** Implementación de bases de datos en páginas web, mejores habilidades en los diseños de páginas web y la creación de sitios web rentables.
 - **Lo haré así:** Creando proyectos personales en los cuales pueda aprender sobre todas estas cosas, con el objetivo de tener mejores trabajos en mi portafolio y de esta manera empezar a producir.
 
+git commit -m "En los próximos 3 meses aprenderé: Implementación de bases de datos en páginas web, mejores habilidades en diseño web y creación de sitios web rentables"
+
+git commit -m "Lo haré así: Creando proyectos personales enfocados en fortalecer mi portafolio para empezar a producir"
+
 ---
 
 ## Relectura en la Misión 8 — Release 1.0 *(16 de diciembre de 2026)*
 
-Al inicio del sprint veía la ética profesional principalmente como cumplir principios de transparencia, cuidado de datos y responsabilidad con la calidad de forma individual. Tras atravesar las ocho misiones, entiendo que ser una profesional ética en software es una práctica cotidiana que se demuestra **en relación con los demás y bajo presión**: implica sostener valores no negociables (respeto, responsabilidad, honestidad e integridad) incluso cuando hay jerarquías o estrés, comunicar con claridad sin ocultar información ni imponer, escuchar y dar espacio al equipo, regular mis emociones antes de reaccionar y adaptarme a los cambios del cliente con honestidad y orden[span_23](start_span)[span_23](end_span)[span_24](start_span)[span_24](end_span)[span_25](start_span)[span_25](end_span)[span_26](start_span)[span_26](end_span)[span_27](start_span)[span_27](end_span)[span_28](start_span)[span_28](end_span).
+Al inicio del sprint veía la ética profesional principalmente como cumplir principios de transparencia, cuidado de datos y responsabilidad con la calidad de forma individual. Tras atravesar las ocho misiones, entiendo que ser una profesional ética en software es una práctica cotidiana que se demuestra **en relación con los demás y bajo presión**: implica sostener valores no negociables (respeto, responsabilidad, honestidad e integridad) incluso cuando hay jerarquías o estrés, comunicar con claridad sin ocultar información ni imponer, escuchar y dar espacio al equipo, regular mis emociones antes de reaccionar y adaptarme a los cambios del cliente con honestidad y orden.
 
 - **Lo que se mantuvo de mi respuesta inicial:** La convicción de actuar con honestidad y transparencia, proteger la información y a las personas, y entregar trabajo responsable y bien hecho.
 - **Lo que evolucionó en mi versión profesional 1.0:** Hoy veo la ética conectada directamente con la comunicación clara (traducir lo técnico para evitar malentendidos), la resolución sana de conflictos, el liderazgo desde la escucha, la gestión emocional frente a la presión y la adaptabilidad ante cambios inesperados sin perder la integridad.
 - **Mi compromiso en etapa productiva (Release 1.0):** Mantenerme fiel a mis valores no negociables, comunicarme con claridad y respeto con clientes y compañeros, pedir y ofrecer ayuda a tiempo, y seguir construyendo mi criterio técnico y humano con constancia.
+
+---
+
+## Release 1.0 publicado — Sprint completado · 8 de 8
+
+- **Estado:** `v1.0` publicado.
+- **¿Integramos las siete habilidades en una situación de selección laboral y valoramos nuestro avance?** Sí: ética, liderazgo, trabajo en equipo, comunicación eficaz, resolución de problemas, inteligencia emocional y adaptabilidad consolidadas en esta bitácora como evidencia de mi evolución.
+- **Próximo paso:** **la etapa productiva**.
